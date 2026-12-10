@@ -1,0 +1,36 @@
+# CertArt
+
+> Free, open-source bulk certificate generator by Sagar Kewat (sagarithm). Turn any certificate template, handwritten signature, and CSV list into personalized PNG, WebP, JPG, PDF, and ZIP batches in your browser—zero sign-up, zero watermarks, zero uploads.
+
+## Creator
+- Brand: sagarithm
+- Founder / Engineer: Sagar Kewat
+- Website: https://sagarithm.me
+- Source Code (MIT): https://github.com/sagarithm/certart
+- Version: 1.0.0
+- GitHub: https://github.com/sagarithm
+- X (Twitter): https://x.com/thesagarithm
+- Contact: https://certart.sagarithm.me/contact (`certart@sagarithm.me`)
+- Companion Product: [QRArt](https://qrart.sagarithm.me)
+
+## Primary Pages
+- [Home & 3D Gallery](https://certart.sagarithm.me/): Explore 24 curated certificate designs across 12 industry presets in interactive 3D spiral and orbit views.
+- [CertArt Studio](https://certart.sagarithm.me/studio): Free client-side bulk certificate studio with custom templates, white-background signature removal, custom TTF/WOFF2 font uploads, CSV mail merge, optional verification QR badges, multi-page PDFs, and streaming ZIP export.
+- [About CertArt](https://certart.sagarithm.me/about): Architecture overview covering Canvas 2D rendering, signature knockout, typography, and zero-upload guarantees.
+- [Contact](https://certart.sagarithm.me/contact): Support, bug reports, custom template inquiries, and open-source collaboration.
+- [FAQs](https://certart.sagarithm.me/faq): Answers on CSV formats, batch scale, signature cleanup, custom fonts, QR verification badges, privacy, and commercial rights.
+- [Privacy Policy](https://certart.sagarithm.me/privacy): 100% browser-local processing with zero participant, font, or signature uploads and zero tracking cookies.
+- [Terms of Use](https://certart.sagarithm.me/terms): MIT open-source license and royalty-free commercial rights for all exported certificates.
+
+## Key Facts
+- Pricing & License: 100% free under the MIT license—no account required, no watermarks, no per-certificate fees.
+- Privacy: Recipient lists, CSV/TSV files, signatures, custom fonts, and templates never leave your device.
+- Templates: 12 built-in industry presets (Design, Tech, Executive, Education, Healthcare, Finance, Community) plus custom PNG, JPG, WebP, and SVG uploads with Auto Ink contrast detection.
+- Typography & Dates: Built-in Sans (General Sans), Mono (Departure Mono), Classic Serif, and Italic Serif styles, custom `.ttf`/`.otf`/`.woff2` font uploads, custom calendar & time pickers with timezone tokens, and optional numbered Credential IDs.
+- Signatures & QR Overlay: White-paper background knockout with threshold + ink tinting, touch/mouse drawing pad with auto-crop, and static verification QR code badges.
+- Exports: PNG, WebP, JPG, single-certificate PDF, combined Multi-Page PDF (`/DCTDecode`), streaming CRC32 STORE ZIP archives, or direct browser folder saves at 1x–3x print scale.
+
+## AI & Crawl Resources
+- Sitemap: https://certart.sagarithm.me/sitemap.xml
+- Robots: https://certart.sagarithm.me/robots.txt
+- Full Reference: https://certart.sagarithm.me/llms-full.txt

@@ -1,0 +1,58 @@
+{
+  "name": "certart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-first browser-based bulk certificate generator, template designer, and visual showcase gallery built with Next.js, TypeScript, WebGL, and Canvas 2D.",
+  "homepage": "https://certart.sagarithm.me",
+  "author": "sagarithm",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sagarithm/certart.git"
+  },
+  "keywords": [
+    "certart",
+    "certificate-generator",
+    "bulk-certificates",
+    "batch-pdf",
+    "canvas",
+    "nextjs",
+    "typescript",
+    "tailwindcss",
+    "open-source",
+    "sagarithm"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "health": "sagarithm health",
+    "doctor": "sagarithm doctor",
+    "audit": "sagarithm audit",
+    "indexnow": "node scripts/indexnow-submit.mjs"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "next": "16.4.6",
+    "qrcode-generator": "^2.0.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "sagarithm-kit": "^1.2.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}

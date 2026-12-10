@@ -1,0 +1,1694 @@
+/* CertArt Studio Design System (sagarithm aesthetic) */
+.sagarithm {
+  color-scheme: light;
+  --sgr-panel: #f6f5f9;
+  --sgr-card: #eceaf1;
+  --sgr-field: #e1dee8;
+  --sgr-field-hover: #d9d5e1;
+  --sgr-fill: #cbc6d6;
+  --sgr-fill-hover: #c0bbcc;
+  --sgr-chip: #fbfafd;
+  --sgr-line: #dedbe5;
+  --sgr-line-strong: #c9c5d2;
+  --sgr-label: #5f5b67;
+  --sgr-ink: #111111;
+  --sgr-text: #111111;
+  --sgr-muted: #625e6a;
+  --sgr-good: #2f9e57;
+  --sgr-warn: #c98a12;
+  --sgr-danger: #d9434f;
+  --sgr-radius: 12px;
+  --sgr-r-sm: 10px;
+  --sgr-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --sgr-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --sgr-font: "General Sans", ui-sans-serif, system-ui, sans-serif;
+  --sgr-font-accent: var(--font-sgr-mono), "Departure Mono", ui-monospace, monospace;
+
+  container: sgr / inline-size;
+  width: 100%;
+  color: var(--sgr-text);
+  font: 14px/1.45 var(--sgr-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sagarithm * {
+  box-sizing: border-box;
+}
+
+.sagarithm input,
+.sagarithm select,
+.sagarithm textarea,
+.sagarithm button {
+  font: inherit;
+  color: inherit;
+}
+
+.sagarithm button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sagarithm ::selection {
+  background: var(--sgr-text);
+  color: var(--sgr-panel);
+}
+
+.sagarithm :focus-visible {
+  outline: 1px solid var(--sgr-text);
+  outline-offset: 2px;
+}
+
+.sagarithm .sgr-section h2,
+.sagarithm .sgr-stagehead strong,
+.sagarithm .sgr-tabs button,
+.sagarithm .sgr-segmented button,
+.sagarithm .sgr-file-sub,
+.sagarithm .sgr-status,
+.sagarithm .sgr-value.sgr-png-size,
+.sagarithm .sgr-switch small,
+.sagarithm .sgr-intro-tag,
+.sagarithm .sgr-btn {
+  font-family: var(--sgr-font-accent);
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-synthesis: none;
+}
+
+.sagarithm .sgr-badge,
+.sagarithm .sgr-field input,
+.sagarithm .sgr-field textarea {
+  font-family: var(--sgr-font-accent);
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+.sagarithm .sgr-i {
+  display: block;
+  width: 12px;
+  height: 12px;
+  flex: none;
+  background: currentColor;
+  -webkit-mask: var(--sgr-icon) center/contain no-repeat;
+  mask: var(--sgr-icon) center/contain no-repeat;
+  transition: transform 0.35s var(--sgr-spring);
+}
+
+.sagarithm .sgr-i-reset {
+  --sgr-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6a3.5 3.5 0 1 0 1-2.5M2.5 1.5v2.5H5' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3C/svg%3E");
+}
+
+.sagarithm .sgr-i-upload {
+  --sgr-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M6 8.5V2M3 4.5 6 1.5l3 3M2 10.5h8' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+.sagarithm .sgr-i-close {
+  --sgr-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 3l6 6M9 3 3 9' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+.sagarithm .sgr-i-download {
+  --sgr-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M6 1.5v6.5M3 5.5 6 8.5l3-3M2 10.5h8' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+.sagarithm .sgr-app {
+  width: 100%;
+}
+
+.sagarithm .sgr-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, 360px) minmax(0, 1fr);
+  gap: 0;
+  align-items: start;
+  padding: 8px;
+  border-radius: 28px;
+  background: var(--sgr-panel);
+}
+
+.sagarithm .sgr-controls {
+  position: sticky;
+  top: 32px;
+  height: calc(100svh - 64px);
+  min-height: 524px;
+  max-height: 944px;
+  overflow: auto;
+  padding: 22px 20px;
+  border-radius: 20px;
+  background: var(--sgr-card);
+  scrollbar-width: none;
+}
+
+.sagarithm .sgr-controls::-webkit-scrollbar {
+  display: none;
+}
+
+.sagarithm .sgr-scroll-thumb {
+  position: absolute;
+  top: 0;
+  right: 5px;
+  z-index: 5;
+  width: 4px;
+  border-radius: 4px;
+  background: var(--sgr-line-strong);
+  opacity: 0;
+  cursor: grab;
+  touch-action: none;
+  transition: opacity 0.35s, width 0.2s var(--sgr-ease), right 0.2s var(--sgr-ease), background 0.2s;
+}
+
+.sagarithm .sgr-scroll-thumb::before {
+  content: "";
+  position: absolute;
+  inset: 0 -6px;
+}
+
+.sagarithm .sgr-controls:hover .sgr-scroll-thumb,
+.sagarithm .sgr-controls.scrolling .sgr-scroll-thumb,
+.sagarithm .sgr-scroll-thumb.dragging {
+  opacity: 1;
+}
+
+.sagarithm .sgr-scroll-thumb.dragging {
+  cursor: grabbing;
+}
+
+.sagarithm .sgr-controls.no-scroll .sgr-scroll-thumb {
+  display: none;
+}
+
+.sagarithm .sgr-section {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--sgr-line);
+}
+
+.sagarithm .sgr-section:first-of-type {
+  padding-top: 0;
+}
+
+.sagarithm .sgr-section:last-of-type {
+  border: 0;
+}
+
+.sagarithm .sgr-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 2px 0;
+  color: var(--sgr-text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sagarithm .sgr-section h2 > .sgr-section-toggle {
+  all: unset;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.sagarithm .sgr-section h2 .sgr-num {
+  color: var(--sgr-muted);
+  transition: transform 0.4s var(--sgr-spring);
+}
+
+.sagarithm .sgr-section h2::after {
+  content: "";
+  margin-left: auto;
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid var(--sgr-muted);
+  border-bottom: 1.5px solid var(--sgr-muted);
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.45s var(--sgr-ease), border-color 0.2s;
+}
+
+.sagarithm .sgr-section.closed h2::after {
+  transform: translateY(1px) rotate(-45deg);
+}
+
+.sagarithm .sgr-section-body {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 0.55s var(--sgr-ease), opacity 0.35s;
+}
+
+.sagarithm .sgr-section-body > div {
+  min-height: 0;
+  overflow: hidden;
+  padding: 0 10px 10px;
+  margin: 0 -10px -10px;
+}
+
+.sagarithm .sgr-section.closed .sgr-section-body {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+
+.sagarithm .sgr-field {
+  margin-top: 14px;
+}
+
+.sagarithm .sgr-labelrow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 7px;
+}
+
+.sagarithm .sgr-labelrow span:first-child {
+  font-weight: 500;
+}
+
+.sagarithm .sgr-value {
+  display: inline-block;
+  font-family: var(--sgr-font);
+  font-size: 13px;
+  font-weight: 450;
+  color: var(--sgr-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.sagarithm .sgr-track .sgr-value {
+  color: var(--sgr-text);
+}
+
+.sagarithm .sgr-hint {
+  margin: 10px 0 0;
+  color: var(--sgr-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.sagarithm .sgr-field input:not([type="color"]):not([type="checkbox"]):not([type="file"]):not(.sgr-sr-only),
+.sagarithm .sgr-field select {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  border: 0;
+  background: var(--sgr-field);
+  border-radius: var(--sgr-radius);
+  padding: 0 12px;
+  font-size: 13px;
+  color: var(--sgr-text);
+  outline: none;
+  transition: background 0.2s, box-shadow 0.3s var(--sgr-ease);
+}
+
+.sagarithm .sgr-field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 112px;
+  max-height: 210px;
+  resize: vertical;
+  border: 0;
+  background: var(--sgr-field);
+  border-radius: var(--sgr-radius);
+  padding: 10px 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--sgr-text);
+  outline: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  transition: background 0.2s, box-shadow 0.3s var(--sgr-ease);
+}
+
+.sagarithm .sgr-field textarea::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.sagarithm .sgr-field input:not([type="color"]):not([type="checkbox"]):not([type="file"]):not(.sgr-sr-only):hover:not(:disabled),
+.sagarithm .sgr-field textarea:hover:not(:disabled),
+.sagarithm .sgr-field select:hover:not(:disabled) {
+  background: var(--sgr-field-hover);
+}
+
+.sagarithm .sgr-field input:not([type="color"]):not([type="checkbox"]):not([type="file"]):not(.sgr-sr-only):focus,
+.sagarithm .sgr-field textarea:focus,
+.sagarithm .sgr-field select:focus {
+  background: var(--sgr-field-hover);
+  box-shadow: 0 0 0 1px var(--sgr-text);
+}
+
+.sagarithm .sgr-sliders {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.sagarithm .sgr-slider {
+  --sgr-p: 50%;
+}
+
+.sagarithm .sgr-track {
+  position: relative;
+  height: 40px;
+  border-radius: var(--sgr-radius);
+  background: var(--sgr-field);
+  overflow: hidden;
+  isolation: isolate;
+  transition: background 0.25s, box-shadow 0.25s;
+}
+
+.sagarithm .sgr-track::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--sgr-p);
+  background: var(--sgr-fill);
+  z-index: -1;
+  transition: width 0.45s var(--sgr-ease), background 0.25s;
+}
+
+.sagarithm .sgr-track::after {
+  content: "";
+  position: absolute;
+  top: 11px;
+  bottom: 11px;
+  left: var(--sgr-p);
+  width: 2px;
+  margin-left: -1px;
+  border-radius: 2px;
+  background: var(--sgr-text);
+  opacity: 0;
+  pointer-events: none;
+  transition: left 0.45s var(--sgr-ease), top 0.3s var(--sgr-spring),
+    bottom 0.3s var(--sgr-spring), opacity 0.25s, background 0.2s;
+}
+
+.sagarithm .sgr-ticks {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--sgr-line-strong) 0 1px,
+    transparent 1px 10%
+  );
+  opacity: 0;
+  transform: translateY(3px);
+  transition: opacity 0.3s, transform 0.4s var(--sgr-ease);
+  pointer-events: none;
+}
+
+.sagarithm .sgr-track:hover {
+  background: var(--sgr-field-hover);
+}
+
+.sagarithm .sgr-track:hover::before {
+  background: var(--sgr-fill-hover);
+}
+
+.sagarithm .sgr-track:hover::after {
+  top: 10px;
+  bottom: 10px;
+  opacity: 0.7;
+}
+
+.sagarithm .sgr-track:hover .sgr-ticks {
+  opacity: 1;
+  transform: none;
+}
+
+.sagarithm .sgr-slider.active .sgr-track::before,
+.sagarithm .sgr-slider.active .sgr-track::after {
+  transition: none;
+}
+
+.sagarithm .sgr-slider.active .sgr-track::after {
+  top: 6px;
+  bottom: 6px;
+  opacity: 1;
+  background: var(--sgr-text);
+}
+
+.sagarithm .sgr-track:has(input:focus-visible) {
+  box-shadow: 0 0 0 1px var(--sgr-text);
+}
+
+.sagarithm .sgr-track input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  z-index: 1;
+  touch-action: pan-y;
+}
+
+.sagarithm .sgr-track-label,
+.sagarithm .sgr-track .sgr-value {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 2;
+  white-space: nowrap;
+}
+
+.sagarithm .sgr-track-label {
+  left: 14px;
+  font-weight: 500;
+  color: var(--sgr-label);
+}
+
+.sagarithm .sgr-track .sgr-value {
+  right: 14px;
+  color: var(--sgr-text);
+}
+
+.sagarithm .sgr-reset {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-top: -12px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--sgr-muted);
+  cursor: pointer;
+  opacity: 0;
+  transform: scale(0.6) rotate(90deg);
+  pointer-events: none;
+  transition: opacity 0.25s, transform 0.45s var(--sgr-spring), color 0.2s, background 0.2s;
+}
+
+.sagarithm .sgr-slider.changed .sgr-track .sgr-value {
+  right: 38px;
+}
+
+.sagarithm .sgr-slider.changed .sgr-reset {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.sagarithm .sgr-segmented {
+  --sgr-index: 0;
+  --sgr-gap: 4px;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--sgr-n), minmax(0, 1fr));
+  gap: var(--sgr-gap);
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--sgr-field);
+}
+
+.sagarithm .sgr-segmented::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 4px;
+  width: calc((100% - 8px - (var(--sgr-n) - 1) * var(--sgr-gap)) / var(--sgr-n));
+  border-radius: 999px;
+  background: var(--sgr-chip);
+  transform: translateX(calc(var(--sgr-index) * (100% + var(--sgr-gap))));
+  transition: transform 0.45s var(--sgr-ease);
+}
+
+.sagarithm .sgr-segmented button {
+  position: relative;
+  z-index: 1;
+  height: 30px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--sgr-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  padding: 0 8px;
+}
+
+.sagarithm .sgr-segmented button[aria-checked="true"],
+.sagarithm .sgr-segmented button[aria-selected="true"],
+.sagarithm .sgr-segmented button[aria-pressed="true"] {
+  color: var(--sgr-text);
+}
+
+.sagarithm .sgr-segmented-sm button {
+  height: 30px;
+  font-size: 11px;
+}
+
+.sagarithm .sgr-actions .sgr-segmented {
+  min-width: 106px;
+  flex-shrink: 0;
+}
+
+.sagarithm .sgr-actions .sgr-format-segmented {
+  min-width: 214px;
+  flex-shrink: 0;
+}
+
+.sagarithm .sgr-actions .sgr-segmented button {
+  padding: 0 5px;
+  font-size: 10.5px;
+}
+
+.sagarithm .sgr-tabs {
+  display: none;
+}
+
+.sagarithm .sgr-switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.sagarithm .sgr-switch span {
+  font-weight: 500;
+}
+
+.sagarithm .sgr-switch input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sagarithm .sgr-switch i {
+  position: relative;
+  flex: none;
+  width: 38px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--sgr-line-strong);
+  transition: background 0.3s;
+}
+
+.sagarithm .sgr-switch i::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: var(--sgr-chip);
+  transition: transform 0.45s var(--sgr-spring);
+}
+
+.sagarithm .sgr-switch input:checked + i {
+  background: var(--sgr-text);
+}
+
+.sagarithm .sgr-switch input:checked + i::after {
+  transform: translateX(16px);
+}
+
+.sagarithm .sgr-drop {
+  position: relative;
+  height: 122px;
+  margin-top: 12px;
+  border-radius: 18px;
+  background: var(--sgr-field);
+  overflow: hidden;
+  transition: height 0.5s var(--sgr-spring), background 0.3s;
+}
+
+.sagarithm .sgr-drop.compact {
+  height: 98px;
+}
+
+.sagarithm .sgr-drop input {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.sagarithm .sgr-drop-idle,
+.sagarithm .sgr-drop-file {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.3s, transform 0.5s var(--sgr-ease);
+}
+
+.sagarithm .sgr-drop-idle {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 3px;
+  padding: 0 16px;
+  text-align: center;
+}
+
+.sagarithm .sgr-drop-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  background: var(--sgr-chip);
+  color: var(--sgr-text);
+}
+
+.sagarithm .sgr-drop-idle .sgr-roll,
+.sagarithm .sgr-drop-idle strong {
+  font-weight: 500;
+  font-size: 13.5px;
+  color: var(--sgr-text);
+}
+
+.sagarithm .sgr-roll {
+  display: block;
+  height: 1.45em;
+  overflow: hidden;
+}
+
+.sagarithm .sgr-roll span {
+  display: block;
+  transition: transform 0.5s var(--sgr-ease);
+}
+
+.sagarithm .sgr-roll span::after {
+  content: attr(data-label);
+  display: block;
+}
+
+.sagarithm .sgr-drop:hover .sgr-roll span,
+.sagarithm .sgr-drop:focus-within .sgr-roll span {
+  transform: translateY(-50%);
+}
+
+.sagarithm .sgr-drop-sub {
+  font-size: 12.5px;
+  color: var(--sgr-muted);
+}
+
+.sagarithm .sgr-drop-file {
+  display: grid;
+  grid-template-columns: 44px 1fr 32px;
+  gap: 10px;
+  align-items: center;
+  padding: 0 12px;
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+}
+
+.sagarithm .sgr-drop.has-file {
+  height: 68px;
+}
+
+.sagarithm .sgr-drop.has-file .sgr-drop-idle {
+  opacity: 0;
+  transform: translateY(-14px);
+}
+
+.sagarithm .sgr-drop.has-file .sgr-drop-file {
+  opacity: 1;
+  transform: none;
+}
+
+.sagarithm .sgr-thumb {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--sgr-chip);
+}
+
+.sagarithm .sgr-thumb img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.sagarithm .sgr-badge {
+  position: absolute;
+  left: -4px;
+  bottom: -4px;
+  padding: 1px 4px 0;
+  border-radius: 4px;
+  background: var(--sgr-text);
+  color: var(--sgr-panel);
+  font-size: 9px;
+}
+
+.sagarithm .sgr-file-meta {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.sagarithm .sgr-file-meta strong {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sagarithm .sgr-file-sub {
+  color: var(--sgr-muted);
+  font-size: 10.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sagarithm .sgr-remove {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  color: var(--sgr-muted);
+  pointer-events: auto;
+}
+
+.sagarithm .sgr-remove:hover {
+  background: var(--sgr-fill);
+  color: var(--sgr-text);
+}
+
+/* Stage right panel */
+.sagarithm .sgr-stage {
+  position: sticky;
+  top: 32px;
+  height: calc(100svh - 64px);
+  min-height: 524px;
+  max-height: 944px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sagarithm .sgr-stagehead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px 14px 26px;
+}
+
+.sagarithm .sgr-stagehead-right {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  min-width: 0;
+}
+
+.sagarithm .sgr-canvaswrap {
+  position: relative;
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 20px 26px;
+  min-height: 0;
+}
+
+.sagarithm canvas.sgr-cert-canvas {
+  display: block;
+  max-width: 100%;
+  max-height: calc(clamp(524px, 100svh - 64px, 944px) - 210px);
+  width: auto;
+  height: auto;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 12px 36px rgba(17, 17, 17, 0.12);
+  cursor: grab;
+  touch-action: none;
+}
+
+.sagarithm canvas.sgr-cert-canvas.dragging {
+  cursor: grabbing;
+}
+
+.sagarithm .sgr-actions {
+  display: flex;
+  gap: 8px;
+  padding: 14px 18px 14px 26px;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sagarithm .sgr-export-size {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  min-width: 0;
+}
+
+.sagarithm .sgr-png-size {
+  color: var(--sgr-muted);
+  white-space: nowrap;
+  font-size: 11px;
+}
+
+.sagarithm .sgr-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+.sagarithm .sgr-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sgr-field);
+  color: var(--sgr-text);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, transform 0.3s var(--sgr-spring);
+}
+
+.sagarithm .sgr-btn:hover:not([disabled]) {
+  background: var(--sgr-fill);
+}
+
+.sagarithm .sgr-btn[disabled] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.sagarithm .sgr-primary {
+  background: var(--sgr-text);
+  color: var(--sgr-panel);
+}
+
+.sagarithm .sgr-primary:hover:not([disabled]) {
+  background: #2a2a2a;
+}
+
+.sagarithm .sgr-kind-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  padding: 3px;
+  border-radius: 12px;
+  background: var(--sgr-field);
+}
+
+.sagarithm .sgr-kind-grid.cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sagarithm .sgr-kind-grid.cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.sagarithm .sgr-kind-grid button {
+  height: 30px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--sgr-muted);
+  font-family: var(--sgr-font-accent);
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sagarithm .sgr-kind-grid.cols-dense button {
+  padding: 0 3px;
+  font-size: 9.5px;
+  letter-spacing: 0.03em;
+}
+
+.sagarithm .sgr-kind-grid button[aria-pressed="true"] {
+  background: var(--sgr-card);
+  color: var(--sgr-ink);
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.08);
+}
+
+.sagarithm .sgr-swatches {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5.5px;
+  padding: 6px;
+  border-radius: 12px;
+  background: var(--sgr-field);
+  margin-top: 6px;
+}
+
+.sagarithm .sgr-swatch {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1.5px solid rgba(17, 17, 17, 0.16);
+  cursor: pointer;
+}
+
+.sagarithm .sgr-swatch[aria-pressed="true"] {
+  border-color: var(--sgr-ink);
+  box-shadow: 0 0 0 2px var(--sgr-card), 0 0 0 3.5px var(--sgr-ink);
+}
+
+.sagarithm .sgr-color-pick {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 8px 0 4px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sgr-card);
+  color: var(--sgr-text);
+  font-family: var(--sgr-font-accent);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.sagarithm .sgr-color-pick:hover,
+.sagarithm .sgr-color-pick.open {
+  background: var(--sgr-chip);
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.08);
+}
+
+.sagarithm .sgr-color-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(17, 17, 17, 0.16);
+  flex: none;
+}
+
+.sagarithm .sgr-pill-btn {
+  position: relative;
+  overflow: hidden;
+  height: 26px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sgr-field);
+  color: var(--sgr-text);
+  font-family: var(--sgr-font-accent);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sagarithm .sgr-pill-btn:hover:not([disabled]) {
+  background: var(--sgr-fill);
+}
+
+.sagarithm .sgr-pill-btn.active {
+  background: var(--sgr-ink);
+  color: var(--sgr-panel);
+}
+
+/* CertArt Stage Stepper, Diagnostics, Progress & Signature Pad */
+.sagarithm .sgr-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 6px;
+  margin: -4px 0;
+  border-radius: 999px;
+  background: var(--sgr-card);
+}
+
+.sagarithm .sgr-stepper-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--sgr-field);
+  color: var(--sgr-ink);
+  font-family: var(--sgr-font-accent);
+  font-size: 11px;
+}
+
+.sagarithm .sgr-stepper-btn:hover:not([disabled]) {
+  background: var(--sgr-fill);
+}
+
+.sagarithm .sgr-stepper-name {
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.sagarithm .sgr-industry-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.sagarithm .sgr-industry-bar button {
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--sgr-field);
+  color: var(--sgr-muted);
+  font-family: var(--sgr-font-accent);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sagarithm .sgr-industry-bar button[aria-pressed="true"] {
+  background: var(--sgr-chip);
+  color: var(--sgr-ink);
+  box-shadow: 0 1px 3px rgba(17, 17, 17, 0.08);
+}
+
+.sagarithm .sgr-preset-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.sagarithm .sgr-preset-sub {
+  font-family: var(--sgr-font-accent);
+  font-size: 9.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--sgr-muted);
+}
+
+.sagarithm .sgr-preset-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 11px;
+  background: var(--sgr-field);
+  text-align: left;
+  cursor: pointer;
+  border: 0;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.sagarithm .sgr-preset-card:hover {
+  background: var(--sgr-field-hover);
+}
+
+.sagarithm .sgr-preset-card[aria-pressed="true"] {
+  background: var(--sgr-chip);
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.08);
+}
+
+.sagarithm .sgr-preset-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  flex: none;
+  border: 1px solid rgba(17, 17, 17, 0.16);
+}
+
+.sagarithm .sgr-preset-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--sgr-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sagarithm .sgr-progress-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--sgr-field);
+  overflow: hidden;
+}
+
+.sagarithm .sgr-progress-bar i {
+  display: block;
+  height: 100%;
+  background: var(--sgr-ink);
+  transition: width 0.15s linear;
+}
+
+.sagarithm .sgr-signpad-box {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 14px;
+  background: var(--sgr-chip);
+  border: 1px solid var(--sgr-line);
+}
+
+.sagarithm .sgr-signpad-canvas {
+  width: 100%;
+  height: 120px;
+  display: block;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px dashed var(--sgr-line-strong);
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.sagarithm .sgr-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--sgr-muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.sagarithm .sgr-dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  color: var(--sgr-warn);
+}
+
+.sagarithm .sgr-status.good {
+  visibility: hidden;
+  width: 0;
+  overflow: hidden;
+  margin: 0;
+}
+
+.sagarithm .sgr-status.bad .sgr-dot {
+  color: var(--sgr-danger);
+}
+
+.sagarithm .sgr-status.warn .sgr-dot,
+.sagarithm .sgr-status.bad .sgr-dot {
+  animation: sgr-pulse 1.6s ease-out infinite;
+}
+
+@keyframes sgr-pulse {
+  from {
+    box-shadow: 0 0 0 0 currentColor;
+  }
+
+  to {
+    box-shadow: 0 0 0 7px transparent;
+  }
+}
+
+.sagarithm .sgr-field-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+/* Custom QRArt Popover, Select Dropdown, Color Picker & Calendar UI */
+.sagarithm .sgr-select-trigger {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border: 0;
+  border-radius: var(--sgr-radius);
+  background: var(--sgr-field);
+  padding: 0 12px;
+  font-family: var(--sgr-font);
+  font-size: 13px;
+  font-weight: 450;
+  color: var(--sgr-text);
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.25s var(--sgr-ease);
+}
+
+.sagarithm .sgr-select-trigger:hover {
+  background: var(--sgr-field-hover);
+}
+
+.sagarithm .sgr-select-trigger.open {
+  background: var(--sgr-field-hover);
+  box-shadow: 0 0 0 1px var(--sgr-text);
+}
+
+.sagarithm .sgr-select-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sagarithm .sgr-select-chevron {
+  flex: none;
+  color: var(--sgr-muted);
+  transition: transform 0.25s var(--sgr-ease);
+}
+
+.sagarithm .sgr-select-trigger.open .sgr-select-chevron {
+  transform: rotate(180deg);
+}
+
+.sagarithm .sgr-time-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 4px;
+}
+
+.sagarithm .sgr-time-row .sgr-select-trigger {
+  padding: 0 8px;
+  font-family: var(--sgr-font-accent);
+  font-size: 12px;
+}
+
+.sagarithm .sgr-time-sep {
+  font-family: var(--sgr-font-accent);
+  font-size: 12px;
+  color: var(--sgr-muted);
+}
+
+.sgr-popover-portal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  pointer-events: none;
+  container-type: normal;
+  width: auto;
+}
+
+.sagarithm .sgr-popover {
+  position: fixed;
+  box-sizing: border-box;
+  pointer-events: auto;
+  padding: 6px;
+  max-height: calc(100dvh - 16px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  border-radius: 16px;
+  background: var(--sgr-chip);
+  border: 1px solid var(--sgr-line-strong);
+  box-shadow: 0 16px 40px rgba(17, 17, 17, 0.16), 0 2px 6px rgba(17, 17, 17, 0.06);
+  opacity: 0;
+  transform: translateY(-4px) scale(0.98);
+  transition: opacity 0.16s var(--sgr-ease), transform 0.2s var(--sgr-ease);
+}
+
+.sagarithm .sgr-popover::-webkit-scrollbar {
+  display: none;
+}
+
+.sagarithm .sgr-popover.ready {
+  opacity: 1;
+  transform: none;
+}
+
+.sagarithm .sgr-select-menu {
+  display: grid;
+  gap: 2px;
+  max-height: 240px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.sagarithm .sgr-select-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.sagarithm .sgr-select-opt {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--sgr-text);
+  font-family: var(--sgr-font);
+  font-size: 13px;
+  font-weight: 450;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.16s;
+}
+
+.sagarithm .sgr-select-opt:hover {
+  background: var(--sgr-card);
+}
+
+.sagarithm .sgr-select-opt.selected {
+  background: var(--sgr-field);
+  font-weight: 500;
+}
+
+.sagarithm .sgr-cpick {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  box-sizing: border-box;
+  gap: 10px;
+  padding: 6px;
+}
+
+.sagarithm .sgr-cpick-sv {
+  position: relative;
+  width: 100%;
+  height: 128px;
+  border-radius: 10px;
+  background-image:
+    linear-gradient(to top, #000000, transparent),
+    linear-gradient(to right, #ffffff, transparent);
+  cursor: crosshair;
+  touch-action: none;
+  box-shadow: inset 0 0 0 1px rgba(17, 17, 17, 0.1);
+}
+
+.sagarithm .sgr-cpick-reticle {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1.5px rgba(17, 17, 17, 0.55);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.sagarithm .sgr-cpick-hue {
+  position: relative;
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    #ff0000 0%,
+    #ffff00 17%,
+    #00ff00 33%,
+    #00ffff 50%,
+    #0000ff 67%,
+    #ff00ff 83%,
+    #ff0000 100%
+  );
+  cursor: ew-resize;
+  touch-action: none;
+  box-shadow: inset 0 0 0 1px rgba(17, 17, 17, 0.12);
+}
+
+.sagarithm .sgr-cpick-thumb {
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: var(--sgr-chip);
+  border: 2px solid var(--sgr-ink);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  box-shadow: 0 1px 3px rgba(17, 17, 17, 0.25);
+}
+
+.sagarithm .sgr-cpick-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.sagarithm .sgr-cpick-hex {
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--sgr-field);
+  padding: 0 8px;
+  font-family: var(--sgr-font-accent);
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sgr-text);
+  outline: none;
+}
+
+.sagarithm .sgr-cpick-hex:focus {
+  box-shadow: 0 0 0 1px var(--sgr-ink);
+}
+
+.sagarithm .sgr-cpick-presets {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 5.5px;
+  padding: 3px 2px;
+}
+
+.sagarithm .sgr-cal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  box-sizing: border-box;
+  gap: 8px;
+  padding: 6px;
+}
+
+.sagarithm .sgr-cal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.sagarithm .sgr-cal-title {
+  font-family: var(--sgr-font-accent);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sgr-text);
+}
+
+.sagarithm .sgr-cal-weekdays,
+.sagarithm .sgr-cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 2px;
+  text-align: center;
+}
+
+.sagarithm .sgr-cal-weekdays span {
+  font-family: var(--sgr-font-accent);
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sgr-muted);
+  padding: 2px 0;
+}
+
+.sagarithm .sgr-cal-day {
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--sgr-text);
+  font-size: 12.5px;
+  font-weight: 450;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+
+.sagarithm .sgr-cal-day:hover {
+  background: var(--sgr-field);
+}
+
+.sagarithm .sgr-cal-day.outside {
+  color: var(--sgr-muted);
+  opacity: 0.55;
+}
+
+.sagarithm .sgr-cal-day.today {
+  box-shadow: inset 0 0 0 1px var(--sgr-line-strong);
+}
+
+.sagarithm .sgr-cal-day.selected {
+  background: var(--sgr-ink);
+  color: var(--sgr-panel);
+  font-weight: 500;
+}
+
+.sagarithm .sgr-cal-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 4px;
+  border-top: 1px solid var(--sgr-line);
+}
+
+@container sgr (max-width: 900px) {
+  .sagarithm .sgr-layout {
+    grid-template-columns: 1fr;
+    padding: 8px;
+    border-radius: 24px;
+  }
+
+  .sagarithm .sgr-controls {
+    position: static;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+    padding: 18px 14px;
+    border-radius: 18px;
+  }
+
+  .sagarithm .sgr-stage {
+    display: contents;
+  }
+
+  .sagarithm .sgr-stagehead {
+    order: -3;
+    flex-wrap: wrap;
+    padding: 14px 12px;
+  }
+
+  .sagarithm .sgr-canvaswrap {
+    order: -2;
+    padding: 4px 10px 14px;
+  }
+
+  .sagarithm canvas.sgr-cert-canvas {
+    max-height: min(36svh, 290px);
+  }
+
+  .sagarithm .sgr-actions {
+    order: 1;
+    flex-wrap: wrap;
+    padding: 14px 6px 6px;
+  }
+
+  .sagarithm .sgr-export-size {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+  }
+
+  .sagarithm .sgr-actions .sgr-format-segmented,
+  .sagarithm .sgr-actions .sgr-segmented {
+    min-width: 0;
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .sagarithm .sgr-stagehead-right {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .sagarithm .sgr-stepper-name {
+    max-width: 130px;
+  }
+
+  .sagarithm .sgr-tabs {
+    display: grid;
+    margin-bottom: 16px;
+  }
+
+  .sagarithm .sgr-controls .sgr-section {
+    display: none;
+    padding: 0;
+    border: 0;
+  }
+
+  .sagarithm .sgr-controls .sgr-section.current {
+    display: block;
+  }
+
+  .sagarithm .sgr-controls .sgr-section h2 {
+    display: none;
+  }
+
+  .sagarithm .sgr-scroll-thumb {
+    display: none;
+  }
+
+  .sagarithm .sgr-buttons {
+    flex: 1 1 100%;
+  }
+
+  .sagarithm .sgr-buttons .sgr-btn {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+@media (width > 900px) {
+  .sgr-page-studio .sagarithm,
+  .sgr-page-studio .sgr-app,
+  .sgr-page-studio .sgr-layout {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .sgr-page-studio .sagarithm .sgr-layout {
+    align-items: stretch;
+  }
+
+  .sgr-page-studio .sagarithm .sgr-controls,
+  .sgr-page-studio .sagarithm .sgr-stage {
+    position: relative;
+    top: auto;
+    height: 100%;
+    min-height: 0;
+    max-height: none;
+  }
+
+  .sgr-page-studio .sagarithm canvas.sgr-cert-canvas {
+    max-height: calc(100svh - 230px);
+  }
+}
+
+.sagarithm.wait .sgr-section,
+.sagarithm.wait .sgr-stage {
+  opacity: 0;
+}

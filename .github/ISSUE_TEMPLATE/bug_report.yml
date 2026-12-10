@@ -1,0 +1,54 @@
+name: Bug Report
+description: Report a rendering, CSV parsing, export, or UI issue in CertArt
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue! **Reminder:** Never paste private participant lists, personal emails, or real signature files into public issues—use synthetic sample data instead.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Studio (/studio) — Rendering & Layers
+        - Studio (/studio) — CSV / TSV Roster & Tokens
+        - Studio (/studio) — Signature Knockout / Draw Pad / QR
+        - Studio (/studio) — Export (PNG / WebP / JPG / PDF / ZIP / Folder)
+        - 3D Showcase Gallery (/)
+        - Editorial Pages, SEO & Accessibility
+        - Build / Tests / CI
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & OS
+      placeholder: e.g. Chrome 131 on Windows 11 / Safari on macOS
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Include preset name, export format, or synthetic CSV snippet if applicable.
+      value: |
+        1. Open `/studio`
+        2. Select preset / upload synthetic asset...
+        3. Trigger action...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true

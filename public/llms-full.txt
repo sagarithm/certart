@@ -1,0 +1,99 @@
+# CertArt — Full Technical & Product Reference
+
+> CertArt (https://certart.sagarithm.me) is a free, MIT open-source client-side bulk certificate generator and template showcase created by Sagar Kewat (sagarithm). Turn one certificate template into hundreds or thousands of personalized certificates directly inside the browser with zero server uploads.
+
+## 1. What CertArt Does
+Event organizers, universities, hackathons, healthcare CME boards, finance compliance teams, and communities use CertArt to personalize and issue certificates at scale without spreadsheets-to-SaaS uploads or per-recipient fees.
+- **No sign-up, no paywalls, no watermarks.**
+- **100% local processing:** HTML5 Canvas 2D compositing, CSV/TSV mail merge, signature white-background removal, custom TTF/OTF/WOFF2 font loading, optional static verification QR code generation, multi-page PDF assembly, and streaming ZIP archives execute strictly inside your browser.
+- **Print & digital fidelity:** Exports clean raster files (`PNG`, `WEBP`, `JPG`) and crisp `/DCTDecode` PDF packets up to `3x` scale.
+
+## 2. Creator & Organisation
+- **Brand:** sagarithm (https://sagarithm.me)
+- **Founder & Engineer:** Sagar Kewat
+- **Source Code (MIT, v1.0.0):** https://github.com/sagarithm/certart
+- **Product Support / Direct Contact:** https://certart.sagarithm.me/contact · `certart@sagarithm.me`
+- **General Contact:** https://sagarithm.me/contact
+- **GitHub:** https://github.com/sagarithm
+- **X (Twitter):** https://x.com/thesagarithm
+- **Companion Tool:** QRArt (https://qrart.sagarithm.me)
+
+## 3. How to Generate Bulk Certificates in CertArt Studio
+Url: `https://certart.sagarithm.me/studio`
+
+1. **01 Template** — Start with one of 12 industry starter presets or drop a custom `PNG`, `JPG`, `WebP`, or `SVG` template. Run `Auto Ink` to sample background luminance and match typography contrast automatically, or choose from 8 curated ink swatches plus a custom color picker.
+2. **02 Layers & Fonts** — Toggle and position `Recipient`, `Citation`, `Date`, `Cred ID`, `Signature`, and optional `Verify QR` directly on the live `<canvas>` with automatic horizontal/vertical center snapping guides. Style layers with built-in fonts (`General Sans`, `Departure Mono`, Classic Serif, Italic Serif) or upload custom `.ttf`, `.otf`, and `.woff2` brand fonts. Pick dates with the built-in calendar UI, customize date/time & timezone formatting (`IST`, `UTC`, etc.), enable optional Credential ID prefixes, and embed `{token}` CSV fields (`{name}`, `{track}`, `{date}`, `{id}`).
+3. **03 Sign** — Upload a phone photo or scan of a handwritten signature and enable `Knockout White BG` (adjustable threshold + ink tint) to strip white paper cleanly, or draw a vector stroke directly on the built-in signature pad with transparent auto-crop.
+4. **04 Batch & Export** — Paste one participant name per line or upload a `.csv`/`.tsv` roster (`name`, `track`/`subtitle`, `date`, `id`, `verify`/`url`). CertArt reports row count, flags duplicate entries, and provides `Longest name` preview checks before exporting single files or batches (`PNG`, `WEBP`, `JPG`, `PDF` / combined Multi-Page PDF packet, `ZIP`, or direct local folder save).
+
+## 4. 3D Certificate Gallery (24 Designs across 12 Presets)
+Interactive 3D Spiral / Orbit showcase on `https://certart.sagarithm.me/` launching directly into `/studio?template=<presetId>`:
+
+### Starter Presets (12)
+1. `editorial-lilac` — Editorial Lilac (Product & Brand Design · Design)
+2. `obsidian-noir` — Obsidian Noir (AI, Systems & Keynotes · Tech)
+3. `summit-ivory` — Summit Ivory (Executive & Board Honors · Executive)
+4. `hackathon-grid` — Cyber Sprint (Hackathons & SaaS · Tech)
+5. `fellowship-mint` — Emerald Laureate (CleanTech & NGO · Community)
+6. `terracotta-award` — Warm Sandstone (Architecture & Arts · Design)
+7. `clinical-medical` — Clinical Pearl (Medical CME & Biotech · Healthcare)
+8. `university-chancellor` — Academy Parchment (University & STEM · Education)
+9. `fintech-compliance` — Vault Compliance (Finance, Risk & Legal · Finance)
+10. `cyber-security` — ZeroTrust SOC (Cybersecurity & Cloud · Tech)
+11. `atelier-luxury` — Atelier Champagne (Culinary & Hospitality · Executive)
+12. `sports-athletics` — Apex Championship (Athletics & Esports · Community)
+
+### Curated Gallery Cards (24)
+1. `cert-01-editorial-lilac` — Editorial Fellowship (Design)
+2. `cert-02-obsidian-noir` — Systems & AI Laureate (Tech)
+3. `cert-03-summit-ivory` — Executive Strategy (Executive)
+4. `cert-04-hackathon-grid` — Global Builders Sprint (Tech)
+5. `cert-05-fellowship-mint` — Climate Tech Cohort (Community)
+6. `cert-06-terracotta-award` — Architecture Biennale (Design)
+7. `cert-07-clinical-medical` — Clinical CME Board (Healthcare)
+8. `cert-08-university-chancellor` — Chancellor STEM Honors (Education)
+9. `cert-09-fintech-compliance` — FinTech Risk Audit (Finance)
+10. `cert-10-cyber-security` — ZeroTrust SOC Tier (Tech)
+11. `cert-11-atelier-luxury` — Culinary & Hospitality (Executive)
+12. `cert-12-sports-athletics` — Championship Finals (Community)
+13. `cert-13-type-workshop` — Typography Residency (Design)
+14. `cert-14-midnight-merit` — Distributed Kernel (Tech)
+15. `cert-15-board-fellowship` — Managing Directors (Executive)
+16. `cert-16-open-source-award` — Open Source Maintainer (Tech)
+17. `cert-17-civic-lab` — Clean Energy Grant (Community)
+18. `cert-18-studio-mentor` — Spatial Jury Prize (Design)
+19. `cert-19-biotech-summit` — Genomics Symposium (Healthcare)
+20. `cert-20-dean-merit` — Graduate Fellowship (Education)
+21. `cert-21-aml-certification` — Banking Compliance (Finance)
+22. `cert-22-cloud-defender` — DevSecOps Architect (Tech)
+23. `cert-23-sommelier-guild` — Atelier Distinction (Executive)
+24. `cert-24-esports-masters` — Pro League Honors (Community)
+
+## 5. Frequently Asked Questions
+- **Is CertArt really free and open source?**
+  Yes. CertArt is MIT open-source and 100% free to use with no accounts, no watermarks, no batch size paywalls, and no recurring subscriptions. Everything runs locally in your browser.
+- **How many certificates can CertArt generate at once?**
+  CertArt is engineered for large events. Using fast hardware-encoded `/DCTDecode` JPEG PDFs and streaming ZIP archives, you can generate hundreds or thousands of certificates—and export them as one merged multi-page PDF, an archive ZIP, or directly into a chosen folder on supported browsers.
+- **Are participant lists, emails, or signature images uploaded to a server?**
+  Never. CSV parsing, canvas rendering, signature background removal, verification QR creation, PDF assembly, and ZIP packaging happen 100% on your device. No names, emails, or signatures ever leave your browser.
+- **Can I upload my own certificate background and remove white backgrounds from signatures?**
+  Yes. Upload any custom PNG, JPG, WebP, or SVG certificate design. For signatures, upload a photo/scan or draw on the built-in pad, then enable "Knockout White BG" and adjust threshold and ink tint so pen strokes blend seamlessly without a white box.
+- **Which data formats does bulk import support?**
+  Paste one recipient name per line (bullets are cleaned automatically) or paste/upload CSV and TSV files with columns like `name`, `track`, `date`, `id`, and `verify`. CertArt also checks for duplicate names and highlights the longest name before exporting.
+- **What export formats are available in CertArt Studio?**
+  You can export individual certificates or full batches in lossless PNG, compact WebP, lightweight JPG, individual print PDFs, or a single combined Multi-Page PDF packet ready for print shops.
+- **Can I upload custom brand fonts?**
+  Yes. Choose from built-in Sans (General Sans), Mono (Departure Mono), Classic Serif, or Italic Serif styles, or upload your own `.ttf`, `.otf`, or `.woff2` font file directly on your device.
+- **How do verification QR codes on certificates work?**
+  Enable the Verification QR badge to embed a static QR code encoding each certificate's unique Credential ID or verification URL (for example `https://yourdomain.com/verify?id=CERT-2026-0001`). Because it is static, it never expires.
+- **Can I reposition text fields, signatures, and QR badges visually?**
+  Yes. Click any layer in the preview canvas or sidebar and drag it directly onto your template with automatic horizontal/vertical center snapping guides, or fine-tune percentages with sliders.
+- **Can organizations and universities use CertArt commercially?**
+  Yes. Generated certificates belong completely to you for commercial conferences, healthcare CMEs, finance compliance programs, universities, hackathons, and awards under the MIT open-source tool license.
+
+## 6. Primary Endpoints & Discovery
+- Canonical Origin: `https://certart.sagarithm.me`
+- XML Sitemap: `https://certart.sagarithm.me/sitemap.xml`
+- Robots Policy: `https://certart.sagarithm.me/robots.txt`
+- Concise Summary: `https://certart.sagarithm.me/llms.txt`
+- Full Reference: `https://certart.sagarithm.me/llms-full.txt`

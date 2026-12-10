@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: FAQ & Usage Help
+    url: https://certart.sagarithm.me/faq
+    about: Check CertArt FAQs on CSV formats, batch limits, signature cleanup, and licensing
+  - name: Security & Privacy Contact
+    url: https://sagarithm.me/contact
+    about: Report private security vulnerabilities directly (never post sensitive data publicly)

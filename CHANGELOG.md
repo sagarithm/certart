@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to **CertArt** (`https://certart.sagarithm.me`) are documented in this file.
+
+## [1.0.0] — 2026-12-10
+
+### Added
+- **Client-Side Certificate Engine** (`src/lib/cert/`): Deterministic `1400×988` (scaled `1×`–`3×`) Canvas 2D renderer (`renderer.ts`), CSV/TSV/plain roster parser & manifest exporter (`csvParser.ts`), soft-feather white-paper signature luma knockout (`signatureProcessor.ts`), static Level-M verification QR badge drawer (`qrOverlay.ts`), pure TypeScript `/DCTDecode` PDF 1.4 writer (`pdfExporter.ts`), streaming CRC32 STORE ZIP writer (`zipWriter.ts`), validated JSON layout import/export (`configIO.ts`), priority diagnostic status helper (`status.ts`), and batch/directory orchestrator (`batchExport.ts`).
+- **3D Showcase & Studio UI** (`/` & `/studio`): Dual-layer 60-slot 3D Spiral & Orbit showcase over WebGL FBM clouds (`SgrGallery3D.tsx`), 12 multi-industry presets across 7 industry filters, frosted popover studio controls (`SgrPortalPopover`, `SgrColorField`, `SgrSelect`, `SgrDatePicker`, `SgrTimePicker`, `SgrFileDropzone`, `SgrSegmentedControl`, `SgrStudioSection`, `SgrStatusBadge`, `SgrRecipientStepper`), trim-cropping signature drawing pad (`SgrSignaturePad`), one-click `Sample CSV`, `Clean dupes`, `Export CSV`, `Center X`, `Reset`, `Save JSON` / `Load JSON`, `localStorage` draft persistence (`sgr-certart-draft-v1`), and keyboard canvas nudging (`Arrow`, `Shift+Arrow`, `[` / `]`).
+- **Editorial Routes, SEO & Analytics**: Dedicated pages for `/about`, `/contact`, `/faq`, `/privacy`, `/terms`, and custom `404`, plus Schema.org `@graph` JSON-LD, prioritized 9-entry `sitemap.ts`, `robots.ts` sensitive-path blocks, `llms.txt` / `llms-full.txt`, `npm run indexnow`, and cookieless Vercel Web Analytics.
+- **Open-Source Repository & Testing Infrastructure**: MIT `LICENSE`, brand & trademark reservation notice in `BRAND_GUIDELINES.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `.github/` issue/PR templates & CI workflow, `sagarithm-kit` workspace health integration (`npm run health`, `npm run doctor`, `npm run audit`), full `/docs` suite (`ARCHITECTURE.md`, `STUDIO_GUIDE.md`, `TESTING.md`, `DEPLOYMENT.md`), Vitest unit suites (`test/unit/`), Playwright desktop/mobile E2E (`test/e2e/certart.spec.ts`), and unified 6-stage `test/full_suite.py` runner.
