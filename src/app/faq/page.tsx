@@ -1,13 +1,11 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { SgrBackdrop } from '@/components/SgrBackdrop';
 import { SgrBodyClass } from '@/components/SgrBodyClass';
-import { SgrDecodeLink, SgrDecodeText } from '@/components/SgrDecodeText';
+import { SgrDecodeText } from '@/components/SgrDecodeText';
 import { SgrEditorialNav } from '@/components/SgrEditorialPage';
 import { SgrHeader } from '@/components/SgrHeader';
 import { SgrFaqAccordion } from '@/components/studio/SgrFaqAccordion';
 import { buildFaqGraphJsonLd, buildRouteMetadata } from '@/lib/seo';
-import { SGR_SITE } from '@/lib/tokens';
 
 export const metadata: Metadata = buildRouteMetadata({
   path: '/faq',
@@ -60,23 +58,7 @@ export default function FaqPage() {
 
         <div className="sgr-editorial">
           <SgrFaqAccordion defaultOpen={0} />
-          <nav className="sgr-faq-actions" aria-label="Primary actions">
-            <Link href="/studio" className="sgr-make-btn sgr-mono">
-              OPEN STUDIO
-            </Link>
-            <Link href="/">
-              <SgrDecodeLink className="sgr-mono">EXPLORE 3D GALLERY →</SgrDecodeLink>
-            </Link>
-          </nav>
-          <footer className="sgr-editorial-footer">
-            <div className="sgr-editorial-credit sgr-mono">
-              <a href={SGR_SITE.authorUrl} target="_blank" rel="noopener noreferrer">
-                {`BY ${SGR_SITE.brand.toUpperCase()} ↗`}
-              </a>
-              <span>{SGR_SITE.copyright}</span>
-            </div>
-            <SgrEditorialNav currentPath="/faq" />
-          </footer>
+          <SgrEditorialNav currentPath="/faq" />
         </div>
       </main>
     </div>
